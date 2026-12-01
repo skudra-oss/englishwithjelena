@@ -189,7 +189,8 @@ const LESSONS = {
   l3: "Lesson 3 — 17.11.2026",
   l4: "Lesson 4 — 19.11.2026",
   l5: "Lesson 5 — 24.11.2026",
-  l6: "Lesson 6 — 26.11.2026"
+  l6: "Lesson 6 — 26.11.2026",
+  l7: "Lesson 7 — 01.12.2026"
 };
 const TOPICS = {
   sport: "Sport",
@@ -206,7 +207,8 @@ const TOPICS = {
   food: "Food",
   tech: "Phones and computers",
   money: "Money",
-  clock: "Telling the time"
+  clock: "Telling the time",
+  music: "Music"
 };
 const WORDS = [
   {w:"mountains", d:"Very high land.", ex:"You can climb mountains.", ru:"Горы", l:"l1", t:"nature"},
@@ -289,7 +291,14 @@ const WORDS = [
   {w:"fall asleep", d:"To start sleeping.", ex:"I fall asleep at ten o'clock.", ru:"Засыпать, заснуть", l:"l6", t:"time"},
   {w:"straight away", d:"Now, at once, without waiting. It means the same as \"immediately\".", ex:"I do my homework straight away after school.", ru:"Сразу, немедленно", l:"l6", t:"time"},
   {w:"immediately", d:"Now, at once, without waiting. It means the same as \"straight away\".", ex:"Come here immediately!", ru:"Немедленно, сразу", l:"l6", t:"time"},
-  {w:"but", d:"We use it to join two ideas that are different.", ex:"I like apples, but I don't like bananas.", ru:"Но", l:"l6", t:"useful"}
+  {w:"but", d:"We use it to join two ideas that are different.", ex:"I like apples, but I don't like bananas.", ru:"Но", l:"l6", t:"useful"},
+  {w:"stay at home", d:"To be in your house and not go out.", ex:"When it rains, I stay at home and read.", ru:"Оставаться дома", l:"l7", t:"act"},
+  {w:"modern", d:"New, from the time we live in now — not old.", ex:"My school is a modern building.", ru:"Современный", l:"l7", t:"desc"},
+  {w:"choose", d:"To decide which one you want.", ex:"I always choose the red pen.", ru:"Выбирать", l:"l7", t:"act"},
+  {w:"band", d:"A group of people who play music together.", ex:"My favourite band plays pop music.", ru:"Музыкальная группа", l:"l7", t:"music"},
+  {w:"too", d:"More than you want or need. We say \"too\" + a describing word: too loud, too hot, too big.", ex:"The music is too loud!", ru:"Слишком (too loud — слишком громко)", l:"l7", t:"useful"},
+  {w:"loud", d:"Making a lot of noise — easy to hear.", ex:"The concert was very loud.", ru:"Громкий, громко", l:"l7", t:"music"},
+  {w:"quite", d:"A bit, but not very. We say \"quite\" + a describing word: quite easy, quite cold.", ex:"The test was quite easy.", ru:"Довольно (quite easy — довольно легко)", l:"l7", t:"useful"}
 ];
 WORDS.forEach(x=>x.id=x.l+":"+x.w);
 const TKEYS=Object.keys(TOPICS);const gcls=x=>"g"+(TKEYS.indexOf(x.t)%6);
