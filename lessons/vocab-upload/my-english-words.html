@@ -190,7 +190,8 @@ const LESSONS = {
   l4: "Lesson 4 — 19.11.2026",
   l5: "Lesson 5 — 24.11.2026",
   l6: "Lesson 6 — 26.11.2026",
-  l7: "Lesson 7 — 01.12.2026"
+  l7: "Lesson 7 — 01.12.2026",
+  l8: "Lesson 8 — 03.12.2026"
 };
 const TOPICS = {
   sport: "Sport",
@@ -298,7 +299,19 @@ const WORDS = [
   {w:"band", d:"A group of people who play music together.", ex:"My favourite band plays pop music.", ru:"Музыкальная группа", l:"l7", t:"music"},
   {w:"too", d:"More than you want or need. We say \"too\" + a describing word: too loud, too hot, too big.", ex:"The music is too loud!", ru:"Слишком (too loud — слишком громко)", l:"l7", t:"useful"},
   {w:"loud", d:"Making a lot of noise — easy to hear.", ex:"The concert was very loud.", ru:"Громкий, громко", l:"l7", t:"music"},
-  {w:"quite", d:"A bit, but not very. We say \"quite\" + a describing word: quite easy, quite cold.", ex:"The test was quite easy.", ru:"Довольно (quite easy — довольно легко)", l:"l7", t:"useful"}
+  {w:"quite", d:"A bit, but not very. We say \"quite\" + a describing word: quite easy, quite cold.", ex:"The test was quite easy.", ru:"Довольно (quite easy — довольно легко)", l:"l7", t:"useful"},
+  {w:"answer", d:"What you say or write when someone asks you a question.", ex:"I know the answer!", ru:"Ответ; отвечать", l:"l8", t:"act"},
+  {w:"not much", d:"Only a little.", ex:"I don't like football much.", ru:"Не сильно, не очень", l:"l8", t:"useful"},
+  {w:"the same", d:"Not different.", ex:"My sister and I have the same bag.", ru:"Такой же, одинаковый", l:"l8", t:"desc"},
+  {w:"style", d:"The way something looks or the way someone does things.", ex:"I like her style — she always wears bright colours.", ru:"Стиль", l:"l8", t:"desc"},
+  {w:"anyone", d:"Any person. We often use it in questions and with \"not\".", ex:"Is anyone at home?", ru:"Кто-нибудь; никто (с not)", l:"l8", t:"useful"},
+  {w:"near", d:"Not far from something.", ex:"I live near my school.", ru:"Рядом, близко", l:"l8", t:"place"},
+  {w:"nearby", d:"Not far away, in the area around you.", ex:"There is a park nearby.", ru:"Поблизости, неподалёку", l:"l8", t:"place"},
+  {w:"now", d:"At this moment.", ex:"I am doing my homework now.", ru:"Сейчас", l:"l8", t:"time"},
+  {w:"far away", d:"A long way from here.", ex:"My grandma lives far away.", ru:"Далеко", l:"l8", t:"place"},
+  {w:"bored", d:"How you feel when nothing is interesting.", ex:"I am bored. Let's play a game!", ru:"Скучающий (I am bored — мне скучно)", l:"l8", t:"desc"},
+  {w:"get bored", d:"To start feeling bored.", ex:"I get bored on long car trips.", ru:"Заскучать, начинать скучать", l:"l8", t:"desc"},
+  {w:"when", d:"At what time. We also use it to join two sentences.", ex:"When do you get up? — I'm happy when it snows.", ru:"Когда", l:"l8", t:"time"}
 ];
 WORDS.forEach(x=>x.id=x.l+":"+x.w);
 const TKEYS=Object.keys(TOPICS);const gcls=x=>"g"+(TKEYS.indexOf(x.t)%6);
