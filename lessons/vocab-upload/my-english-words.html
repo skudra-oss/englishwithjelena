@@ -191,7 +191,10 @@ const LESSONS = {
   l5: "Lesson 5 — 24.11.2026",
   l6: "Lesson 6 — 26.11.2026",
   l7: "Lesson 7 — 01.12.2026",
-  l8: "Lesson 8 — 03.12.2026"
+  l8: "Lesson 8 — 03.12.2026",
+  l9: "Lesson 9 — 08.12.2026",
+  l10: "Lesson 10 — 10.12.2026",
+  l11: "Lesson 11 — 22.12.2026"
 };
 const TOPICS = {
   sport: "Sport",
@@ -311,7 +314,37 @@ const WORDS = [
   {w:"far away", d:"A long way from here.", ex:"My grandma lives far away.", ru:"Далеко", l:"l8", t:"place"},
   {w:"bored", d:"How you feel when nothing is interesting.", ex:"I am bored. Let's play a game!", ru:"Скучающий (I am bored — мне скучно)", l:"l8", t:"desc"},
   {w:"get bored", d:"To start feeling bored.", ex:"I get bored on long car trips.", ru:"Заскучать, начинать скучать", l:"l8", t:"desc"},
-  {w:"when", d:"At what time. We also use it to join two sentences.", ex:"When do you get up? — I'm happy when it snows.", ru:"Когда", l:"l8", t:"time"}
+  {w:"when", d:"At what time. We also use it to join two sentences.", ex:"When do you get up? — I'm happy when it snows.", ru:"Когда", l:"l8", t:"time"},
+  {w:"weekend", d:"Saturday and Sunday.", ex:"What do you do at the weekend?", ru:"Выходные", l:"l9", t:"time"},
+  {w:"outside", d:"Not in a building — in the street, garden or park.", ex:"Let's play outside!", ru:"На улице, снаружи", l:"l9", t:"place"},
+  {w:"weather", d:"How it is outside: sunny, rainy, cold, windy.", ex:"The weather is cold today.", ru:"Погода", l:"l9", t:"nature"},
+  {w:"become", d:"To start to be something.", ex:"I want to become a doctor.", ru:"Становиться, стать", l:"l9", t:"act"},
+  {w:"get to know", d:"To meet someone and learn about them.", ex:"I want to get to know my new classmates.", ru:"Познакомиться, узнать (человека) поближе", l:"l9", t:"act"},
+  {w:"everyone", d:"All people.", ex:"Everyone in my class likes music.", ru:"Все, каждый", l:"l9", t:"useful"},
+  {w:"performance", d:"When people sing, dance, play music or act for other people.", ex:"The school performance was great.", ru:"Выступление", l:"l9", t:"music"},
+  {w:"get advice", d:"To ask someone what you should do and listen to them. We say \"advice\", not \"an advice\".", ex:"I get advice from my mum.", ru:"Получить совет", l:"l9", t:"act"},
+  {w:"important", d:"Something that matters a lot.", ex:"Sleep is important.", ru:"Важный", l:"l9", t:"desc"},
+  {w:"serious", d:"Not funny; or very important.", ex:"Why are you so serious today?", ru:"Серьёзный", l:"l9", t:"desc"},
+  {w:"already", d:"Before now, earlier than you think.", ex:"I have already done my homework.", ru:"Уже", l:"l9", t:"time"},
+  {w:"own", d:"It belongs to you, not to someone else.", ex:"I have my own room.", ru:"Свой, собственный", l:"l9", t:"useful"},
+  {w:"opinion", d:"What you think about something.", ex:"In my opinion, the film is boring.", ru:"Мнение", l:"l9", t:"useful"},
+  {w:"it doesn't matter", d:"It is not important.", ex:"Red or blue? It doesn't matter.", ru:"Неважно, не имеет значения", l:"l9", t:"useful"},
+  {w:"I don't mind", d:"It's OK for me, I am happy with either.", ex:"Pizza or pasta? I don't mind.", ru:"Мне всё равно, я не против", l:"l9", t:"useful"},
+  {w:"enjoy", d:"To like doing something and have a good time.", ex:"I enjoy reading books.", ru:"Наслаждаться, получать удовольствие", l:"l9", t:"act"},
+  {w:"soon", d:"In a short time from now.", ex:"The holidays start soon!", ru:"Скоро", l:"l9", t:"time"},
+  {w:"almost", d:"Nearly, but not completely.", ex:"I am almost ready.", ru:"Почти", l:"l10", t:"useful"},
+  {w:"expensive", d:"It costs a lot of money.", ex:"This phone is very expensive.", ru:"Дорогой", l:"l10", t:"money"},
+  {w:"exciting", d:"Something that makes you very happy and interested.", ex:"The football match was exciting!", ru:"Захватывающий, волнующий", l:"l10", t:"desc"},
+  {w:"awesome", d:"Very, very good.", ex:"Your drawing is awesome!", ru:"Потрясающий, классный", l:"l10", t:"desc"},
+  {w:"cosy", d:"Warm, soft and comfortable.", ex:"My room is small but cosy.", ru:"Уютный", l:"l11", t:"desc"},
+  {w:"blanket", d:"A big warm piece of cloth you put on you in bed or on the sofa.", ex:"I sit on the sofa under a blanket.", ru:"Плед, одеяло", l:"l11", t:"place"},
+  {w:"early", d:"Before the usual time; at the start of the day.", ex:"I get up early on school days.", ru:"Рано, ранний", l:"l11", t:"time"},
+  {w:"many / a lot of", d:"A big number of something. \"Many\" is mostly for questions and \"not\"; \"a lot of\" works everywhere.", ex:"I have a lot of friends. — Do you have many books?", ru:"Много", l:"l11", t:"useful"},
+  {w:"prefer", d:"To like one thing more than another.", ex:"I prefer tea to coffee.", ru:"Предпочитать", l:"l11", t:"act"},
+  {w:"advertise", d:"To show or tell people about something so they buy it.", ex:"They advertise new phones on TV.", ru:"Рекламировать", l:"l11", t:"money"},
+  {w:"guess (guessed)", d:"To say an answer when you are not sure. \"Guessed\" is the past.", ex:"I guessed the answer!", ru:"Угадывать, догадываться (guessed — угадал)", l:"l11", t:"act"},
+  {w:"kind", d:"Nice and friendly to other people.", ex:"My teacher is very kind.", ru:"Добрый", l:"l11", t:"desc"},
+  {w:"peace", d:"A quiet, calm time with no fighting or noise.", ex:"I want some peace and quiet.", ru:"Мир, покой", l:"l11", t:"nature"}
 ];
 WORDS.forEach(x=>x.id=x.l+":"+x.w);
 const TKEYS=Object.keys(TOPICS);const gcls=x=>"g"+(TKEYS.indexOf(x.t)%6);
